@@ -1,0 +1,5 @@
+{
+  "name": "Polyglot Word Search Pro",
+  "description": "An interactive, multi-language word search game designed to help users learn new vocabulary. Players can choose their native language and a language to study, then find words in a grid. The app features multiple difficulty levels, responsive design, and uses text-to-speech to pronounce words, enhancing the learning experience.",
+  "requestFramePermissions": []
+}
